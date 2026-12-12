@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.8.1",
+      "title": "Release testing improvements",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added offline Android device checks before release to help catch workout and storage regressions."
+      ],
+      "fixed": [],
+      "playNotes": "Added offline Android device checks before release to help catch workout and storage regressions."
+    },
+    {
       "version": "0.8.0",
       "title": "Training insights and exercise progress",
       "channel": "development",
