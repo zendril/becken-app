@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.1",
+      "title": "Android release testing",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [],
+      "fixed": [
+        "Free up space for the Android emulator so device checks can run before release."
+      ],
+      "playNotes": "Preview training days and start the next day in order. Log one set at a time with upcoming weights in view. Jump ahead and return to your unfinished set in one tap. This update also improves pre-release device testing."
+    },
+    {
       "version": "0.9.0",
       "title": "Choose a day and log sets out of order",
       "channel": "development",
