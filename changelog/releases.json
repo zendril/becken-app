@@ -8,10 +8,51 @@
   },
   "releases": [
     {
-      "version": "0.9.4",
-      "title": "Getting started with Becken",
+      "version": "0.9.7",
+      "title": "Testing and version guidance",
       "channel": "development",
       "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Clarified how to check which features are available in the installed Internal testing build."
+      ],
+      "fixed": [],
+      "playNotes": "Upgrading from 0.9.4? You can now review corrections before saving, add sets without duplicating a lift, check what a substitution will clear and compare a backup with your current data before restoring. Check your installed version in Settings."
+    },
+    {
+      "version": "0.9.6",
+      "title": "Safer workout edits and backup restores",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Compare your current data with a backup and save a copy before restoring."
+      ],
+      "changed": [
+        "Review changes to a saved workout before saving or discarding them. Active workouts still autosave.",
+        "See which sets a substitution will clear and choose the measurement when the exercises use different defaults."
+      ],
+      "fixed": [
+        "Find exercises already in your workout or routine day and add a set without creating a duplicate."
+      ],
+      "playNotes": "Review edits to past workouts before saving. See which sets a substitution will clear, add sets to an existing exercise, and compare your data with a backup before replacing it."
+    },
+    {
+      "version": "0.9.5",
+      "title": "Internal testing history",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the release history to show that Google Play confirmed version 0.9.4 for Internal testing."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the release history for Internal testing."
+    },
+    {
+      "version": "0.9.4",
+      "title": "Getting started with Becken",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
       "added": [],
       "changed": [
         "Updated the guides for choosing a day, returning to a set, and backing up workouts."
