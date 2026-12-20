@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.10",
+      "title": "Update and recovery checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Added automatic checks that an app update preserves routines, workout history, unfinished sets and settings, and that an earlier backup restores correctly."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Added automatic checks for preserving workouts and settings across updates and recovering training data from an earlier backup."
+    },
+    {
       "version": "0.9.9",
       "title": "Clearer controls on small screens",
       "channel": "development",
