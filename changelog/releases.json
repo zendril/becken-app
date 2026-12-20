@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.3",
+      "title": "Google Play release verification",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [],
+      "fixed": [
+        "Pass the Google Play credential to the automatic check after a successful upload."
+      ],
+      "playNotes": "Fixed an issue that could cause the release check to report a failure after Google Play accepted an update."
+    },
+    {
       "version": "0.9.2",
       "title": "Workout screen reliability",
       "channel": "development",
