@@ -8,6 +8,59 @@
   },
   "releases": [
     {
+      "version": "0.9.2",
+      "title": "Workout screen reliability",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [],
+      "fixed": [
+        "Keep workout screen updates on the main thread and isolate device checks for jumping between sets."
+      ],
+      "playNotes": "Preview training days and start the next day in order. See upcoming weights as you log each set. Jump ahead and return to your unfinished set in one tap. This update also improves device checks for switching sets and editing weights."
+    },
+    {
+      "version": "0.9.1",
+      "title": "Android release testing",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [],
+      "fixed": [
+        "Free up space for the Android emulator so device checks can run before release."
+      ],
+      "playNotes": "Preview training days and start the next day in order. Log one set at a time with upcoming weights in view. Jump ahead and return to your unfinished set in one tap. This update also improves pre-release device testing."
+    },
+    {
+      "version": "0.9.0",
+      "title": "Choose a day and log sets out of order",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "See your last workout, preview any day and start the next day in routine order.",
+        "See every remaining load for the current exercise and expand upcoming exercises to plan ahead.",
+        "Jump to another set and return to your unfinished set with one tap. Undo reopens the last logged set."
+      ],
+      "changed": [
+        "The workout opens on one editable set. All sets keeps the full list available for corrections and exercise changes.",
+        "Find routine creation, editing, import, export and reordering under Manage routines once you have a routine."
+      ],
+      "fixed": [],
+      "playNotes": "Preview training days and start the next day in order. Log one set at a time with upcoming weights in view. Jump ahead and return to your unfinished set in one tap. Open All sets for the full workout or Manage routines for routine tools."
+    },
+    {
+      "version": "0.8.1",
+      "title": "Release testing improvements",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added offline Android device checks before release to help catch workout and storage regressions."
+      ],
+      "fixed": [],
+      "playNotes": "Added offline Android device checks before release to help catch workout and storage regressions."
+    },
+    {
       "version": "0.8.0",
       "title": "Training insights and exercise progress",
       "channel": "development",
