@@ -8,6 +8,23 @@
   },
   "releases": [
     {
+      "version": "0.9.6",
+      "title": "Safer workout edits and backup restores",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Compare your current data with a backup and save a copy before restoring."
+      ],
+      "changed": [
+        "Review changes to a saved workout before saving or discarding them. Active workouts still autosave.",
+        "See which sets a substitution will clear and choose the measurement when the exercises use different defaults."
+      ],
+      "fixed": [
+        "Find exercises already in your workout or routine day and add a set without creating a duplicate."
+      ],
+      "playNotes": "Review edits to past workouts before saving. See which sets a substitution will clear, add sets to an existing exercise, and compare your data with a backup before replacing it."
+    },
+    {
       "version": "0.9.5",
       "title": "Internal testing history",
       "channel": "development",
