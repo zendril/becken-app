@@ -8,10 +8,22 @@
   },
   "releases": [
     {
-      "version": "0.9.4",
-      "title": "Getting started with Becken",
+      "version": "0.9.5",
+      "title": "Internal testing history",
       "channel": "development",
       "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the release history to show that Google Play confirmed version 0.9.4 for Internal testing."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the release history for Internal testing."
+    },
+    {
+      "version": "0.9.4",
+      "title": "Getting started with Becken",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
       "added": [],
       "changed": [
         "Updated the guides for choosing a day, returning to a set, and backing up workouts."
