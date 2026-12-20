@@ -8,6 +8,21 @@
   },
   "releases": [
     {
+      "version": "0.9.9",
+      "title": "Clearer controls on small screens",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Navigation, workout fields and Insights adapt to larger text. Screen readers get more detail about sets, units and chart values.",
+        "Insights uses less memory for calculations on long training histories."
+      ],
+      "fixed": [
+        "Backup restore rejects damaged text. If a file provider interrupts a save, Becken warns that the file may be incomplete and lets you retry."
+      ],
+      "playNotes": "Larger text fits more comfortably in navigation, workout logging and Insights. Screen readers get clearer set and chart details. Insights uses less memory when calculating long histories. Becken also catches damaged text in backups and helps you retry interrupted file saves."
+    },
+    {
       "version": "0.9.8",
       "title": "Internal testing guide",
       "channel": "development",
