@@ -8,6 +8,21 @@
   },
   "releases": [
     {
+      "version": "0.9.11",
+      "title": "Clearer exercise illustrations",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Redrew 20 exercise previews to show changes in position, grip and equipment more clearly.",
+        "Updated step instructions and screen reader descriptions to match the illustrations."
+      ],
+      "fixed": [
+        "Corrected missing movement details such as the lowered heel in the single-leg calf raise and the cable connections in the high-to-low fly."
+      ],
+      "playNotes": "Redrew 20 exercise previews and clarified instructions and screen reader descriptions. See heel movement in single-leg calf raises and how the handles connect in high-to-low cable flies. Illustrations remain previews."
+    },
+    {
       "version": "0.9.10",
       "title": "Update and recovery checks",
       "channel": "development",
