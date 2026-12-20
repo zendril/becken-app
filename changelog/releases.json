@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.7",
+      "title": "Testing and version guidance",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Clarified how to check which features are available in the installed Internal testing build."
+      ],
+      "fixed": [],
+      "playNotes": "Upgrading from 0.9.4? You can now review corrections before saving, add sets without duplicating a lift, check what a substitution will clear and compare a backup with your current data before restoring. Check your installed version in Settings."
+    },
+    {
       "version": "0.9.6",
       "title": "Safer workout edits and backup restores",
       "channel": "development",
