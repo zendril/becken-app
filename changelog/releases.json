@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.2",
+      "title": "Workout screen reliability",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [],
+      "fixed": [
+        "Keep workout screen updates on the main thread and isolate device checks for jumping between sets."
+      ],
+      "playNotes": "Preview training days and start the next day in order. See upcoming weights as you log each set. Jump ahead and return to your unfinished set in one tap. This update also improves device checks for switching sets and editing weights."
+    },
+    {
       "version": "0.9.1",
       "title": "Android release testing",
       "channel": "development",
