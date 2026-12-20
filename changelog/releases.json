@@ -8,12 +8,25 @@
   },
   "releases": [
     {
-      "version": "0.9.7",
-      "title": "Testing and version guidance",
+      "version": "0.9.8",
+      "title": "Internal testing guide",
       "channel": "development",
       "releasedOn": null,
       "added": [],
       "changed": [
+        "Updated the testing guide with steps for checking saved workouts and backup recovery after an update."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the guide for checking your workouts and backups after installing an update."
+    },
+    {
+      "version": "0.9.7",
+      "title": "Safer workout edits and backup recovery",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
+      "added": [],
+      "changed": [
+        "The Internal update includes the workout safeguards from 0.9.6. Review corrections before saving, add sets without duplicating a lift, check substitutions and compare backups before restoring.",
         "Clarified how to check which features are available in the installed Internal testing build."
       ],
       "fixed": [],
