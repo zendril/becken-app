@@ -8,6 +8,18 @@
   },
   "releases": [
     {
+      "version": "0.9.4",
+      "title": "Getting started with Becken",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the guides for choosing a day, returning to a set, and backing up workouts."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the getting started guide with a sample workout, tips for returning to an unfinished set and steps for saving a backup."
+    },
+    {
       "version": "0.9.3",
       "title": "Google Play release verification",
       "channel": "development",
@@ -22,8 +34,8 @@
     {
       "version": "0.9.2",
       "title": "Workout screen reliability",
-      "channel": "development",
-      "releasedOn": null,
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
       "added": [],
       "changed": [],
       "fixed": [
