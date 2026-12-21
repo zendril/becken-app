@@ -8,6 +8,20 @@
   },
   "releases": [
     {
+      "version": "0.9.12",
+      "title": "Faster saves and smaller backups",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Reduced the work needed to save an edited set and reopen long workout histories.",
+        "Made backup files smaller while preserving previous lifts, unfinished sets and exercise details. The 32 MiB limit still applies.",
+        "Moved large Insights calculations into the background and kept the selected chart point and scroll position during refreshes."
+      ],
+      "fixed": [],
+      "playNotes": "Save edits and reopen long histories faster. Smaller backups fit more workouts within the 32 MiB limit. Insights can load large histories in the background while keeping your place."
+    },
+    {
       "version": "0.9.11",
       "title": "Clearer exercise illustrations",
       "channel": "development",
