@@ -8,14 +8,28 @@
   },
   "releases": [
     {
-      "version": "0.9.13",
-      "title": "Pick up where you left off",
+      "version": "0.9.14",
+      "title": "Workout recovery guide",
       "channel": "development",
       "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the testing guide with steps to check an unfinished workout, the Return shortcut and saved backups after an update."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the guide for checking workout recovery and the Return shortcut after restarting Becken."
+    },
+    {
+      "version": "0.9.13",
+      "title": "Pick up where you left off",
+      "channel": "internal",
+      "releasedOn": "2026-12-22",
       "added": [
         "Resume an active workout at your last saved set after restarting Becken. If you jumped ahead, the Return shortcut remembers the unfinished set you left."
       ],
-      "changed": [],
+      "changed": [
+        "This Internal update also includes layouts for large text, 20 redrawn exercise previews, faster edits for long histories and smaller backup files."
+      ],
       "fixed": [
         "Kept the right exercise selected when an older backup reuses a set ID on another lift.",
         "If you edit a workout while saving a copy before restore, the comparison now shows your latest changes."
