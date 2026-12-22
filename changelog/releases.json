@@ -8,6 +8,21 @@
   },
   "releases": [
     {
+      "version": "0.9.13",
+      "title": "Pick up where you left off",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Resume an active workout at your last saved set after restarting Becken. If you jumped ahead, the Return shortcut remembers the unfinished set you left."
+      ],
+      "changed": [],
+      "fixed": [
+        "Kept the right exercise selected when an older backup reuses a set ID on another lift.",
+        "If you edit a workout while saving a copy before restore, the comparison now shows your latest changes."
+      ],
+      "playNotes": "Resume at your last saved set after restarting Becken. If you jumped ahead, Return brings you back to the unfinished set you left. Backup comparisons now refresh if your records change while saving a copy."
+    },
+    {
       "version": "0.9.12",
       "title": "Faster saves and smaller backups",
       "channel": "development",
