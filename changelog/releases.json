@@ -8,12 +8,96 @@
   },
   "releases": [
     {
-      "version": "0.9.7",
-      "title": "Testing and version guidance",
+      "version": "0.9.13",
+      "title": "Pick up where you left off",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Resume an active workout at your last saved set after restarting Becken. If you jumped ahead, the Return shortcut remembers the unfinished set you left."
+      ],
+      "changed": [],
+      "fixed": [
+        "Kept the right exercise selected when an older backup reuses a set ID on another lift.",
+        "If you edit a workout while saving a copy before restore, the comparison now shows your latest changes."
+      ],
+      "playNotes": "Resume at your last saved set after restarting Becken. If you jumped ahead, Return brings you back to the unfinished set you left. Backup comparisons now refresh if your records change while saving a copy."
+    },
+    {
+      "version": "0.9.12",
+      "title": "Faster saves and smaller backups",
       "channel": "development",
       "releasedOn": null,
       "added": [],
       "changed": [
+        "Reduced the work needed to save an edited set and reopen long workout histories.",
+        "Made backup files smaller while preserving previous lifts, unfinished sets and exercise details. The 32 MiB limit still applies.",
+        "Moved large Insights calculations into the background and kept the selected chart point and scroll position during refreshes."
+      ],
+      "fixed": [],
+      "playNotes": "Save edits and reopen long histories faster. Smaller backups fit more workouts within the 32 MiB limit. Insights can load large histories in the background while keeping your place."
+    },
+    {
+      "version": "0.9.11",
+      "title": "Clearer exercise illustrations",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Redrew 20 exercise previews to show changes in position, grip and equipment more clearly.",
+        "Updated step instructions and screen reader descriptions to match the illustrations."
+      ],
+      "fixed": [
+        "Corrected missing movement details such as the lowered heel in the single-leg calf raise and the cable connections in the high-to-low fly."
+      ],
+      "playNotes": "Redrew 20 exercise previews and clarified instructions and screen reader descriptions. See heel movement in single-leg calf raises and how the handles connect in high-to-low cable flies. Illustrations remain previews."
+    },
+    {
+      "version": "0.9.10",
+      "title": "Update and recovery checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Added automatic checks that an app update preserves routines, workout history, unfinished sets and settings, and that an earlier backup restores correctly."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Added automatic checks for preserving workouts and settings across updates and recovering training data from an earlier backup."
+    },
+    {
+      "version": "0.9.9",
+      "title": "Clearer controls on small screens",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Navigation, workout fields and Insights adapt to larger text. Screen readers get more detail about sets, units and chart values.",
+        "Insights uses less memory for calculations on long training histories."
+      ],
+      "fixed": [
+        "Backup restore rejects damaged text. If a file provider interrupts a save, Becken warns that the file may be incomplete and lets you retry."
+      ],
+      "playNotes": "Larger text fits more comfortably in navigation, workout logging and Insights. Screen readers get clearer set and chart details. Insights uses less memory when calculating long histories. Becken also catches damaged text in backups and helps you retry interrupted file saves."
+    },
+    {
+      "version": "0.9.8",
+      "title": "Internal testing guide",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the testing guide with steps for checking saved workouts and backup recovery after an update."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the guide for checking your workouts and backups after installing an update."
+    },
+    {
+      "version": "0.9.7",
+      "title": "Safer workout edits and backup recovery",
+      "channel": "internal",
+      "releasedOn": "2026-12-20",
+      "added": [],
+      "changed": [
+        "The Internal update includes the workout safeguards from 0.9.6. Review corrections before saving, add sets without duplicating a lift, check substitutions and compare backups before restoring.",
         "Clarified how to check which features are available in the installed Internal testing build."
       ],
       "fixed": [],
