@@ -8,6 +8,371 @@
   },
   "releases": [
     {
+      "version": "0.9.44",
+      "title": "Personal progression rules and goals",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Choose working sets, reps and a weight increment. Review suggestions before starting a workout.",
+        "Set a weight goal at an exact rep count and see which saved set reached it."
+      ],
+      "changed": [
+        "Backups now include rules and goal history. Keep an earlier backup for use with older versions."
+      ],
+      "fixed": [],
+      "playNotes": "Set a progression rule and track weight goals from Routines. Review a suggested change before starting and check the saved sets behind your progress. Backups include your rules and goal history. Keep a backup from before updating for older versions."
+    },
+    {
+      "version": "0.9.43",
+      "title": "Offline testing notes",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the notes on training comparisons, backups and local testing."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the notes on training comparisons, backups and local testing."
+    },
+    {
+      "version": "0.9.42",
+      "title": "Review of repeat workouts",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Tested how sample workout dates are counted over four weeks."
+      ],
+      "fixed": [],
+      "playNotes": "Tested how sample workout dates are counted over four weeks."
+    },
+    {
+      "version": "0.9.41",
+      "title": "Dumbbell routine example",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Checked another sample routine for file and clipboard import."
+      ],
+      "fixed": [],
+      "playNotes": "Checked another sample routine for file and clipboard import."
+    },
+    {
+      "version": "0.9.40",
+      "title": "Control saved backup connections",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added recovery checks with simulated access changes."
+      ],
+      "fixed": [
+        "Builds without automatic Drive backup now stop old backup jobs and let you turn off a saved connection."
+      ],
+      "playNotes": "You can turn off a saved Drive connection even when automatic backup is unavailable. Manual file recovery stays available."
+    },
+    {
+      "version": "0.9.39",
+      "title": "Local training comparisons",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added development checks for training goals, source sets and progression examples."
+      ],
+      "fixed": [],
+      "playNotes": "Added development checks for training goals, source sets and progression examples."
+    },
+    {
+      "version": "0.9.38",
+      "title": "Planning for offline checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Clarified which checks can run locally and which need a phone."
+      ],
+      "fixed": [],
+      "playNotes": "Clarified which checks can run locally and which need a phone."
+    },
+    {
+      "version": "0.9.37",
+      "title": "Updated test coverage notes",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the testing notes for workout history, recovery and sample reports."
+      ],
+      "fixed": [],
+      "playNotes": "Updated testing notes. Your workouts and access to current features stay the same."
+    },
+    {
+      "version": "0.9.36",
+      "title": "Planning checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Reviewed planning examples with sample data. Current features and access stay the same."
+      ],
+      "fixed": [],
+      "playNotes": "Reviewed sample calculations. No change to workout logging, saved records or free access."
+    },
+    {
+      "version": "0.9.35",
+      "title": "Sample workout comparisons",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Reviewed examples of how to compare saved sets across four-week periods."
+      ],
+      "fixed": [],
+      "playNotes": "Reviewed sample workout comparisons. Existing features and saved records are unchanged."
+    },
+    {
+      "version": "0.9.34",
+      "title": "Checks for personal records",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Added local checks for lifetime records at a chosen rep count and for four sessions with the same best weight."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Tested personal record comparisons using sample workouts. Existing Insights and saved records are unchanged."
+    },
+    {
+      "version": "0.9.33",
+      "title": "Workout flow checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added local checks for logging, resuming and saving a workout. Usage collection remains off."
+      ],
+      "fixed": [],
+      "playNotes": "Expanded local tests for workout logging and recovery. Your training data and available features are unchanged."
+    },
+    {
+      "version": "0.9.32",
+      "title": "Review of local tests and examples",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated development notes for offline checks, workout comparisons and routine examples."
+      ],
+      "fixed": [],
+      "playNotes": "Updated testing notes for workout comparisons and routine examples. Existing features and saved records are unchanged."
+    },
+    {
+      "version": "0.9.31",
+      "title": "Shorter storage for test reports",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Routine automated test reports now expire after seven days. Signed release archives keep their existing retention period."
+      ],
+      "fixed": [],
+      "playNotes": "Updated testing notes. Workout logging, saved records and available features are unchanged."
+    },
+    {
+      "version": "0.9.30",
+      "title": "Sample reporting checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Checked how sample workouts are counted across days and reporting periods."
+      ],
+      "fixed": [],
+      "playNotes": "Updated internal checks with sample workouts. Workout logging and privacy settings are unchanged."
+    },
+    {
+      "version": "0.9.29",
+      "title": "Sample workout checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added local tests for saving sample workouts, retrying a failed save and returning on a different day."
+      ],
+      "fixed": [],
+      "playNotes": "Expanded local checks with sample workouts. Data handling and workout logging are unchanged."
+    },
+    {
+      "version": "0.9.28",
+      "title": "Planning and verification",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added examples for checking aggregate install counts with sample data."
+      ],
+      "fixed": [],
+      "playNotes": "Updated internal planning notes. Workout logging, saved records and app permissions are unchanged."
+    },
+    {
+      "version": "0.9.27",
+      "title": "Four-week workout comparisons",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [
+        "Added internal calculations and tests to compare saved sets at the same rep count across two four-week periods."
+      ],
+      "changed": [],
+      "fixed": [],
+      "playNotes": "Tested four-week comparisons with sample workouts. Existing Insights and saved records are unchanged."
+    },
+    {
+      "version": "0.9.26",
+      "title": "Routine sharing checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Checked which details a routine export includes and how to preview a plan before importing it."
+      ],
+      "fixed": [],
+      "playNotes": "Updated routine sharing guidance. File formats and saved workouts are unchanged."
+    },
+    {
+      "version": "0.9.25",
+      "title": "Workout and backup walkthroughs",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Prepared walkthroughs for returning to an unfinished set, checking previous loads and reviewing a backup before restoring."
+      ],
+      "fixed": [],
+      "playNotes": "Updated training and backup examples. Workout logging and recovery behavior are unchanged."
+    },
+    {
+      "version": "0.9.24",
+      "title": "Routine import examples",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Prepared sample lifting routines and checked the steps for importing a JSON file or pasting its contents."
+      ],
+      "fixed": [],
+      "playNotes": "Updated routine import examples and instructions. Workout logging and saved records are unchanged."
+    },
+    {
+      "version": "0.9.23",
+      "title": "Privacy review and local tests",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Documented how Becken handles local records, backups and optional sharing. Added local tests for proposed privacy choices using sample workouts."
+      ],
+      "fixed": [],
+      "playNotes": "Updated privacy review notes and tested proposed privacy choices with sample workouts. Data handling is unchanged and app analytics remains off."
+    },
+    {
+      "version": "0.9.22",
+      "title": "Local verification notes",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Documented local checks using sample workouts."
+      ],
+      "fixed": [],
+      "playNotes": "Updated testing notes. Workout logging, saved records and available features are unchanged."
+    },
+    {
+      "version": "0.9.21",
+      "title": "Progression calculations",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added internal tests for when to suggest a weight increase or keep the same weight based on completed sets."
+      ],
+      "fixed": [],
+      "playNotes": "Tested progression calculations with sample workouts. Workout suggestions and saved records are unchanged."
+    },
+    {
+      "version": "0.9.20",
+      "title": "Local analytics tests",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added tests with simulated workouts to check how feature use could be counted. Analytics remains off."
+      ],
+      "fixed": [],
+      "playNotes": "Added local tests using simulated workouts. Analytics remains off. Workout logging and saved data are unchanged."
+    },
+    {
+      "version": "0.9.19",
+      "title": "Documentation review",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Recorded the review of the offline logging and workout navigation examples."
+      ],
+      "fixed": [],
+      "playNotes": "Updated project documentation. Workout logging and saved records are unchanged."
+    },
+    {
+      "version": "0.9.18",
+      "title": "Workout logging guide",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Documented how to log sets offline and return to an unfinished set after switching exercises."
+      ],
+      "fixed": [],
+      "playNotes": "Updated examples of offline logging and the Return shortcut. The app and your saved workouts are unchanged."
+    },
+    {
+      "version": "0.9.17",
+      "title": "Project handoffs",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Updated the project tracker with owners and review steps for three planned improvements."
+      ],
+      "fixed": [],
+      "playNotes": "Updated project handoff documentation. Training and saved records are unchanged."
+    },
+    {
+      "version": "0.9.16",
+      "title": "Project planning guide",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Added a roadmap and handoff checklists for planning and testing future improvements."
+      ],
+      "fixed": [],
+      "playNotes": "Updated project documentation. Workout logging, saved data and current features are unchanged."
+    },
+    {
+      "version": "0.9.15",
+      "title": "More efficient build checks",
+      "channel": "development",
+      "releasedOn": null,
+      "added": [],
+      "changed": [
+        "Moved routine checks to local builds. Full Android tests still run before signing."
+      ],
+      "fixed": [],
+      "playNotes": "Updated the guide for checking workout recovery and the Return shortcut after restarting Becken."
+    },
+    {
       "version": "0.9.14",
       "title": "Workout recovery guide",
       "channel": "development",
